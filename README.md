@@ -15,6 +15,8 @@
 
 ### ⚡ About Me
 
+<img width="36%" align="right" alt="Julia Coding" src="./assets/Girl_Coding.png" />
+
 Software Engineer based in Spain. I enjoy working on backend systems, databases, infrastructure, and data-driven projects. Currently pursuing a **Master's in Data Science and Computer Engineering at UGR**.
 
 * 🎓 **Education:** M.Sc. in Data Science & Computer Engineering | Computer Engineering Graduate (UGR)
