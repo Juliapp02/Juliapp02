@@ -34,17 +34,17 @@ Software Engineer based in Spain. I enjoy working on backend systems, databases,
 <br />
 
 <p align="center">
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/cpp-icon.svg" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=python" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=java" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=rust" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/django-icon.svg" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=django" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/odoo" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=flutter" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=postgres" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=mongodb" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=arch" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=docker" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
   <img src="https://skillicons.dev/icons?i=git" width="50" height="50" style="margin: 12px;" /> &nbsp;&nbsp;
 </p>
 
